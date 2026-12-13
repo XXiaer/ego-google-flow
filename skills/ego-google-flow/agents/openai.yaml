@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ego · Google Flow 视频生成"
+  short_description: "通过 Ego 浏览器操作 Google Flow 代理，生成并下载视频"
+policy:
+  allow_implicit_invocation: true
